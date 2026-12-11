@@ -1,0 +1,4 @@
+assistant: Hello, am I speaking with Rahul?
+user:  no no i am someone
+assistant: Achha, Rahul ji kab free rahenge baat karne ke liye? Main note kar leti hoon.
+assistant: Hello, क्या आप अभी भी लाइन पर हैं?
