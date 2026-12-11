@@ -1,0 +1,23 @@
+assistant: Hello, am I speaking with Rahul?
+user:  yes you are speaking with राहुल
+assistant:  Namaste Rahul ji, main Neha bol rahi hoon Aangan Capital se. Kya aapke paas abhi thoda samay hai? Aapke liye ek pre-approved Loan Against Property offer hai, main kuch quick questions poochna chahti hoon.
+user:  ठीक है मेरे पास समय है
+assistant:  Shukriya Rahul ji. Sabse pehle, kya aapka property residential hai, commercial, ya industrial?
+user:  मेरा एक
+assistant:   Rahul ji, main samajh nahi paayi, kya aap bata sakte hain ki aapka property kis type ka hai? Residential, commercial, ya industrial?
+user:  residential
+assistant:   Achha, residential property hai. Kya yeh property aapke naam par sole hai ya joint ownership mein hai?
+user:  joint ownership
+assistant:   Theek hai Rahul ji, kya aapke paas is property ke original documents verification ke liye ready hain?
+user:  हां है
+assistant:   Bahut achha Rahul ji. Aapko kitna loan chahiye? Yaad rahe, limit pachhattar lakh tak hai.
+user:  मेरा पचास लाख
+assistant:    Samajh gaya Rahul ji, pachaas lakh chahiye aapko. Aapka occupation kya hai, aur aapki income bank mein aati hai ya cash mein?
+user:  मेरा इनका मेरा business है और money comes into my bank account
+assistant:    Theek hai Rahul ji, aap self-employed hain aur income bank mein aati hai. Ab aapke property ki market value kitni hai, andaaza se bhi chalega?
+user:  एक करोड़
+assistant:    Bahut achha Rahul ji, market value ek crore hai. Aap kitne saal mein loan chukana chahenge? Tenure teen se pandrah saal ke beech hona chahiye.
+user:  दस sir
+assistant:    Theek hai Rahul ji, das saal ka tenure note kar liya. Ab main aapko batana chahti hoon ki ek senior loan expert jald hi aapko call karega, jo aapke exact interest rate aur EMI details batayenge. Aapka bahut dhanyavaad, aur aapka din shubh ho!
+user:  thank you
+assistant: Aapka swagat hai Rahul ji, dhanyavaad! Namaste, phir baat hogi.
