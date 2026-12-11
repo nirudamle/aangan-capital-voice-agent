@@ -1,0 +1,27 @@
+assistant: Hello, am I speaking with Rahul?
+user:  yes yes हां आप राहुल से बोल रहे हैं
+assistant:  Rahul ji, main Neha bol rahi hoon Aangan Capital se. Aapke liye ek pre-approved loan against property ka offer hai, pachhattar lakh tak. Kya main aap se kuch eligibility ke sawal pooch sakti hoon?
+user:  हां ठीक है बोलिए
+assistant:  Rahul ji, aapke paas jis property par loan lena chahte hain, wo residential hai, commercial hai, ya industrial?
+user:  वह एक मेरी दुकान है
+assistant:   Samjha, toh aapki property commercial hai. Kya yeh property aapke naam par hai, ya aapke saath kisi aur ka bhi naam hai?
+user:  नहीं मेरी बीवी के साथ वह joint है
+assistant:   Theek hai, toh joint ownership hai. Kya aapke paas us property ke original documents hain, jo verification ke liye ready hon?
+user:  है वह घर पर है original paper
+assistant:   Rahul ji, jab senior expert call karenge, tab tak original documents aapke paas honge na?
+user:  हां होंगे
+assistant:    Aapko kitna loan chahiye Rahul ji?
+user:  मुझे एक पचास लाख
+assistant:    Pachaas lakh, sahi suna maine?
+user:  हां पचास लाख
+assistant:   Rahul ji, aap salaried hain ya self-employed? Aur aapki income bank mein aati hai ya cash mein?
+user:  मेरा एक business है वह पैसा bank में आता है
+assistant:    Theek hai, toh aap self-employed hain aur income bank mein aati hai. Ab aapke property ki market value ka andaaza bata sakte hain?
+user:  लगभग एक करोड़
+assistant:    Ek crore, sahi suna maine?
+user:  हां एक एक कर है
+assistant:   Rahul ji, kitne saal mein aap loan chukana chahenge?
+user:  मुझे एक दस साल लगेगा
+assistant:    Theek hai Rahul ji, das saal mein loan chukana chahenge. Aapke saare jawab mil gaye hain. Ab ek senior loan expert aapko jald hi call karega, jo exact interest rate aur details batayega. Dhanyavaad, aur shubh din!
+user:  thank you ठीक है
+assistant: Aapka bahut dhanyavaad, Rahul ji. Shubh din!
