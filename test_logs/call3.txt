@@ -1,0 +1,20 @@
+assistant: Hello, am I speaking with Rahul?
+user:  yeah yeah
+assistant:  Rahul ji, main Neha bol rahi hoon Aangan Capital se. Kya main aapke paas thoda waqt le sakti hoon? Aapke liye ek pre-approved Loan Against Property offer hai, pachhattar lakh tak ka. Kya abhi baat karna theek rahega?
+user:  हां हां
+assistant:  Shukriya Rahul ji. Sabse pehle, aapke property ka type kya hai? Residential, commercial, ya industrial?
+user: Please back in English on that.
+assistant: Let me connect you with  who speaks English.
+assistant: Thank you, Rahul. Could you please tell me the type of your property? Is it residential, commercial, or industrial?
+user: today
+assistant:  Sorry, Rahul, I didn’t get that. Could you please tell me if your property is residential, commercial, or industrial?
+user:  commercial commercial
+assistant:  Okay, so your property is commercial. Is the ownership solely yours or joint with family or partners?
+user:  no no single single one
+assistant:   Got it, Rahul. Do you have the original property documents ready for verification?
+user:  no no no
+assistant:   Rahul, will you have the original property documents in hand when the senior loan expert calls you?
+user:  no no no
+user:  i don't have anything
+user:  i have only property
+assistant: Rahul, without the original property documents, unfortunately, you do not meet the criteria for this loan offer at this time. Thank you for your time, and have a good day. Goodbye.
