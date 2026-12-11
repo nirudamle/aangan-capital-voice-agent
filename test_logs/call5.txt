@@ -1,0 +1,48 @@
+assistant: Hello, am I speaking with Rahul?
+user: If you record your name and reason for calling, I'll see if this person is available.
+assistant: Let me connect you with  who speaks English.
+assistant: I’m Neha from Aangan Capital, calling for Rahul regarding a pre-approved loan offer. When would be a good time to reach him?
+user:  right now
+assistant: Thank you.
+user:  okay and then
+assistant:  Rahul ji, as an existing customer, you have a pre-approved loan against property offer of up to seventy-five lakh rupees. Is this a good time to ask a few quick eligibility questions?
+user:  yeah sure
+assistant:  What type of property do you have, Rahul ji? Is it residential, commercial, or industrial?
+user:  residential
+assistant:  Okay, so you own a residential property. Is the property solely in your name or jointly owned?
+user:  solely named
+assistant:   Do you have the original property documents ready for verification, Rahul ji?
+user:  yes
+assistant:   How much do you need to borrow, Rahul ji?
+user:  maybe the full amount
+assistant:   So you want to borrow the full amount of seventy-five lakh rupees, is that right?
+user:  yes correct
+assistant:   Thank you, Rahul ji. Are you salaried or self-employed, and does your income come into your bank account?
+user:  self employed
+assistant:  And does your income come mainly through your bank account or in cash, Rahul ji?
+user:  it's a joint account
+assistant:  Thank you for sharing. Just to confirm, Rahul ji, is your income mainly credited to this joint bank account?
+user:  yes
+assistant:   What is the rough current market value of your property, Rahul ji?
+user:  i know
+assistant:  Could you please share a rough estimate of your property's current market value, Rahul ji?
+user:  yeah
+assistant:   Please tell me the approximate market value of your property, Rahul ji.
+user:  it's around one crore
+assistant:   One crore, got it. How many years would you like to repay the loan over, Rahul ji?
+user:  the highest one
+assistant: The
+user:  whichever is available
+assistant:  Rahul ji, the repayment period can be between three to fifteen years. Would you like to choose the maximum of fifteen years?
+user:  yeah
+assistant:  Thank you, Rahul ji. A senior loan expert will call you shortly with exact interest rates. Have a good day!
+user:  thank you
+assistant:  You're welcome, Rahul ji. Goodbye and take care!
+user:  on yeah bye bye
+assistant:  Goodbye, Rahul ji. Thank you for your time!
+user:  thank you
+assistant:  Thank you, Rahul ji. Have a great day!
+user:  yeah i'll hang the phone
+assistant:  Thank you, Rahul ji. Goodbye!
+user:  goodbye
+assistant: Goodbye, Rahul ji. Take care!
